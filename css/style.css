@@ -1,0 +1,55 @@
+h1{
+    letter-spacing: 15px;
+    word-spacing: 50px;
+    color: red;
+    font-family: Mario;
+}
+
+p{
+    text-indent: 50px;
+    text-align: center;
+    writing-mode: horizontal-tb;
+    font-family:Brush Script MT,cursive; 
+}
+
+h2{
+    text-decoration:overline ;
+}
+
+h3{
+    text-decoration: line-through;
+}
+
+h4{
+    text-decoration: underline;
+}
+
+img{
+    width:300px;
+    height: 300px;
+    clip-path: polygon(19% 87%, 51% 15%, 48% 95%, 65% 16%, 36% 94%, 35% 15%, 7% 88%, 20% 11%);
+}
+@font-face{
+    src: url(../fonts/SuperMario256.ttf);
+    font-family: Mario;
+}
+.MyElement{
+    color: blueviolet;
+}
+
+#normalText{
+    font-style: normal;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+#italicText{
+    font-style: italic;
+    font-size: 2 em;
+    font-weight:bold ;
+}
+
+#obliqueText{
+    font-style: oblique;
+    
+}
